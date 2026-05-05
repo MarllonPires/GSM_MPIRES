@@ -2,7 +2,7 @@
 
 Painel web (Node.js + React) para **instalar, atualizar, iniciar, parar e monitorar servidores dedicados** de múltiplos jogos no Windows, usando uma arquitetura de **drivers por jogo**.
 
-- **Pasta padrão (Windows)**: `C:\humanitz`
+- **Pasta padrão (Windows)**: `C:\GSM`
 - **Acesso**: `http://localhost:3000/`
 - **Arranque rápido**: `menu.bat`
 
