@@ -1,0 +1,40 @@
+{
+  "name": "humanitz-webpanel",
+  "version": "2.0.0",
+  "description": "Web Panel to manage HumanitZ Dedicated Server",
+  "main": "server.js",
+  "scripts": {
+    "try-start": "node scripts/try-start-server.mjs",
+    "prestart": "node scripts/ensure-client-build.mjs",
+    "start": "node server.js",
+    "dev": "concurrently \"npm run server\" \"npm run client:dev\"",
+    "preserver": "node scripts/ensure-client-build.mjs",
+    "server": "node server.js",
+    "client:dev": "vite",
+    "client:build": "tsc && vite build",
+    "client:preview": "vite preview"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "express": "^5.2.1",
+    "gamedig": "^5.2.0",
+    "multer": "^2.1.1",
+    "pidusage": "^4.0.1",
+    "ps-list": "^9.0.0",
+    "rcon-node": "^1.3.0",
+    "rcon-srcds": "^2.1.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@typescript-eslint/eslint-plugin": "^6.14.0",
+    "@typescript-eslint/parser": "^6.14.0",
+    "@vitejs/plugin-react": "^4.2.1",
+    "concurrently": "^8.2.2",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.8"
+  }
+}
